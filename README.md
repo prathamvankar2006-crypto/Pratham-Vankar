@@ -15,6 +15,6 @@ I love building interfaces and bringing designs to life. Here are the tools and 
 
 Here are the projects I have built and am currently working on:
 
-* ** Gym Website** - A clean, modern, and fully responsive website for a fitness gym built using Bootstrap 5 and customized CSS.
-* ** FocusGrid (Developer Workspace)** - A frontend productivity dashboard for developers that includes a smart search hub, dark/light mode, a local clock, and keeps track of your browser's battery status using JavaScript.
-* ** Learning & Improving** - Currently sharpening my JavaScript logic and building more hands-on front-end projects.
+* **Gym Website** - A clean, modern, and fully responsive website for a fitness gym built using Bootstrap 5 and customized CSS.
+* **FocusGrid (Developer Workspace)** - A frontend productivity dashboard for developers that includes a smart search hub, dark/light mode, a local clock, and keeps track of your browser's battery status using JavaScript.
+* **Learning & Improving** - Currently sharpening my JavaScript logic and building more hands-on front-end projects.
